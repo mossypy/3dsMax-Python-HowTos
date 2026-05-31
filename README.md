@@ -60,17 +60,6 @@ the Python version in the best Python way known to us. An example of this is tha
 Python samples can be found in [src/samples](/src/samples). These samples may already be in your 3ds Max
 installation directories.
 
-## Houdini Procedural Pipeline How Tos
-
-In addition to the 3ds Max material, the [houdini](/houdini/README.md) directory collects a set of
-portfolio-grade procedural pipeline examples for SideFX Houdini built around USD / Solaris (LOPs),
-Python, MaterialX, Karma and PDG (TOPs):
-
-- [Automated USD Product Configurator](/houdini/usd_product_configurator/README.md) (Solaris & PDG)
-- [Procedural Studio Lighting Rig](/houdini/procedural_lighting_rig/README.md) (Solaris & Python)
-- [Procedural MaterialX Look-Dev & Weathering Pipeline](/houdini/materialx_lookdev/README.md)
-- [Automated Slap-Comp & QC Pipeline](/houdini/slapcomp_qc/README.md) (Karma & COPs/PDG)
-
 ## 3dsMax startup entry point
 
 [pystartup](/src/pystartup/README.md) provides the maxscript code that, when copied to 3ds Max's
